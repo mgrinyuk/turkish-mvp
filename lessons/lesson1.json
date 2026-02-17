@@ -1,0 +1,205 @@
+{
+  "id": 1,
+  "title": "Lesson 1: Travel Experience",
+  "level": "A2",
+  "topic": "Travel",
+  "vocab": [
+  {
+    "tr": "yer",
+    "ru": "место",
+    "audio": "audio/lesson1/word1.mp3"
+  },
+  {
+    "tr": "etkileyici",
+    "ru": "впечатляющий",
+    "audio": "audio/lesson1/word2.mp3"
+  },
+  {
+    "tr": "hediyelik eşya",
+    "ru": "сувенир",
+    "audio": "audio/lesson1/word3.mp3"
+  },
+  {
+    "tr": "ışıklar",
+    "ru": "огни",
+    "audio": "audio/lesson1/word4.mp3"
+  },
+  {
+    "tr": "şehir gezmek",
+    "ru": "осматривать город",
+    "audio": "audio/lesson1/word5.mp3"
+  },
+  {
+    "tr": "sergi",
+    "ru": "выставка",
+    "audio": "audio/lesson1/word6.mp3"
+  },
+  {
+    "tr": "mimar",
+    "ru": "архитектор",
+    "audio": "audio/lesson1/word7.mp3"
+  },
+  {
+    "tr": "sanatçı",
+    "ru": "художник",
+    "audio": "audio/lesson1/word8.mp3"
+  },
+  {
+    "tr": "Boğaz",
+    "ru": "Босфор",
+    "audio": "audio/lesson1/word9.mp3"
+  },
+  {
+    "tr": "vapur",
+    "ru": "паром",
+    "audio": "audio/lesson1/word10.mp3"
+  },
+  {
+    "tr": "otobüs",
+    "ru": "автобус",
+    "audio": "audio/lesson1/word11.mp3"
+  },
+  {
+    "tr": "durak",
+    "ru": "остановка",
+    "audio": "audio/lesson1/word12.mp3"
+  },
+  {
+    "tr": "dönem",
+    "ru": "период, эпоха",
+    "audio": "audio/lesson1/word13.mp3"
+  },
+  {
+    "tr": "kapalıçarşı",
+    "ru": "крытый рынок",
+    "audio": "audio/lesson1/word14.mp3"
+  },
+  {
+    "tr": "köprü",
+    "ru": "мост",
+    "audio": "audio/lesson1/word15.mp3"
+  },
+  {
+    "tr": "gezmek",
+    "ru": "прогуливаться",
+    "audio": "audio/lesson1/word16.mp3"
+  },
+  {
+    "tr": "görmek",
+    "ru": "смотреть",
+    "audio": "audio/lesson1/word17.mp3"
+  },
+  {
+    "tr": "ziyaret etmek",
+    "ru": "посетить",
+    "audio": "audio/lesson1/word18.mp3"
+  },
+  {
+    "tr": "fotoğraf çekmek",
+    "ru": "фотографировать",
+    "audio": "audio/lesson1/word19.mp3"
+  },
+  {
+    "tr": "yemek yemek",
+    "ru": "есть еду",
+    "audio": "audio/lesson1/word20.mp3"
+  },
+  {
+    "tr": "denemek",
+    "ru": "думать",
+    "audio": "audio/lesson1/word21.mp3"
+  },
+  {
+    "tr": "dinlenmek",
+    "ru": "отдыхать",
+    "audio": "audio/lesson1/word22.mp3"
+  },
+  {
+    "tr": "kurmak",
+    "ru": "создать",
+    "audio": "audio/lesson1/word23.mp3"
+  },
+  {
+    "tr": "kalmak",
+    "ru": "осматривать город",
+    "audio": "audio/lesson1/word24.mp3"
+  },
+  {
+    "tr": "yürümek",
+    "ru": "идти пешком",
+    "audio": "audio/lesson1/word25.mp3"
+  },
+  {
+    "tr": "kalabalık",
+    "ru": "многолюдный",
+    "audio": "audio/lesson1/word26.mp3"
+  },
+  {
+    "tr": "yorucu",
+    "ru": "утомительный",
+    "audio": "audio/lesson1/word27.mp3"
+  },
+  {
+    "tr": "ilginç",
+    "ru": "интересный",
+    "audio": "audio/lesson1/word28.mp3"
+  }
+],
+  "phrases": [
+    {
+      "tr": "Geçen hafta İstanbul’a gittim.",
+      "ru": "На прошлой неделе я поехал(а) в Стамбул.",
+      "audio": "audio/lesson1/phrase1.mp3"
+    },
+    {
+      "tr": "Orada üç gün kaldım.",
+      "ru": "Я пробыл там три дня.",
+      "audio": "audio/lesson1/phrase2.mp3"
+    },
+    {
+      "tr": "Çok güzel yerler gördüm.",
+      "ru": "Я увидел много красивых мест.",
+      "audio": "audio/lesson1/phrase3.mp3"
+    },
+    {
+      "tr": "Boğaz’da vapura bindim.",
+      "ru": "Я покатался на пароме по Босфору.",
+      "audio": "audio/lesson1/phrase4.mp3"
+    },
+    {
+      "tr": "Sultanahmet’i ziyaret ettim.",
+      "ru": "Я посетил Султанахмет.",
+      "audio": "audio/lesson1/phrase5.mp3"
+    },
+    {
+      "tr": "Çok fotoğraf çektim.",
+      "ru": "Я сделал много фотографий.",
+      "audio": "audio/lesson1/phrase6.mp3"
+    },
+    {
+      "tr": "Yemekler çok lezzetliydi.",
+      "ru": "Еда была очень вкусной.",
+      "audio": "audio/lesson1/phrase7.mp3"
+    },
+    {
+      "tr": "Çok yoruldum ama çok mutlu oldum.",
+      "ru": "Я очень устал, но был очень счастлив.",
+      "audio": "audio/lesson1/phrase8.mp3"
+    },
+    {
+      "tr": "Kapalıçarşı’da alışveriş yaptım.",
+      "ru": "Я сделал покупки в Капалычарше.",
+      "audio": "audio/lesson1/phrase9.mp3"
+    },
+    {
+      "tr": "İstanbul’u çok beğendim.",
+      "ru": "Стамбул мне очень понравился.",
+      "audio": "audio/lesson1/phrase10.mp3"
+    }
+  ],
+  "text": {
+  "title": "İstanbul’da Bir Gün",
+  "content": "Geçen yaz İstanbul’a gittim. Orada iki gün kaldım.\n\nİlk gün Sultanahmet’e gittim ve Ayasofya’yı ziyaret ettim. Ayasofya 537 yılında Bizans İmparatoru I. Justinianus zamanında yapıldı. Çok kalabalıktı ama çok etkileyiciydi. Sonra bir kafede çay içtim ve simit yedim.\n\nÖğleden sonra Kapalıçarşı’ya gittim. Kapalıçarşı çok eski bir çarşıdır. Osmanlı döneminden kalmıştır. Orada hediyelik eşyalar gördüm ve küçük bir magnet aldım. Fiyatlar biraz pahalıydı ama çok ilginç şeyler vardı.\n\nAkşam Boğaz’a gittim ve vapura bindim. Hava güzeldi. Köprüleri ve ışıkları izledim. Çok fotoğraf çektim. İstanbul gerçekten çok güzel bir şehir. Çok yoruldum ama çok mutlu oldum.\n\nİkinci gün müzeye gittim ve tramvayla şehri gezdim. Sonra otele döndüm ve dinlendim.",
+  "audio": "audio/lesson1/text.mp3"
+}
+}
